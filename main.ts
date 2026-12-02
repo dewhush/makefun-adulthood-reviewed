@@ -1,4 +1,4 @@
-// Two Stars: writes the entry to /output/entry.txt.
+// Two Stars — entrypoint that writes the one-liner to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
