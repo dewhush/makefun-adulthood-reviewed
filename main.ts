@@ -1,9 +1,10 @@
-// Two Stars — entrypoint that writes the one-liner to /output/entry.txt.
-import { mkdirSync, writeFileSync } from "node:fs";
+// Adulthood review, two stars — handed over to the judges.
+import { mkdirSync as prepDir, writeFileSync as emit } from "node:fs";
 
-const line =
-  "Two stars: the free trial was childhood, the subscription is bills, back pain, and pretending to like meetings.";
+const dest: string = "/output";
+prepDir(dest, { recursive: true });
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", line, "utf8");
-console.log(`wrote ${[...line].length} chars`);
+const reviewLine: string = "Two stars: the free trial was childhood, the subscription is bills, back pain, and pretending to like meetings.";
+emit(`${dest}/entry.txt`, reviewLine);
+
+// Zero refunds on this subscription, sadly.
